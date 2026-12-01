@@ -2,3 +2,17 @@ node_modules
 .env
 certs
 .DS_Store
+node_modules/
+dist/
+.next/
+out/
+*.log
+.env.*
+!.env.example
+__pycache__/
+.venv/
+venv/
+.turbo/
+coverage/
+Pods/
+DerivedData/
